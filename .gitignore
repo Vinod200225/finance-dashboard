@@ -1,0 +1,6 @@
+# Keep personal finance data out of the repo
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+~$*
